@@ -1,0 +1,12 @@
+<article class="product-card">
+  <h3>{{ product.name }}</h3>
+  <p>{{ product.unitPrice | currency: 'BRL' }}</p>
+  <button
+    type="button"
+    [disabled]="product.availableStock === 0"
+    [attr.aria-label]="'Adicionar ' + product.name + ' ao carrinho'"
+    (click)="addRequested.emit(product.id)"
+  >
+    {{ product.availableStock === 0 ? 'Indisponível' : 'Adicionar' }}
+  </button>
+</article>

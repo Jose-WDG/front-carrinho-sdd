@@ -1,0 +1,8 @@
+@for (item of items; track item.product.id) {
+  <app-cart-item
+    [item]="item"
+    (increaseRequested)="increaseRequested.emit($event)"
+    (decreaseRequested)="decreaseRequested.emit($event)"
+    (removeRequested)="removeRequested.emit($event)"
+  />
+}

@@ -8,6 +8,12 @@
 
 **Input**: User description: "$ARGUMENTS"
 
+## Business Context *(mandatory)*
+
+- **Problem**: [Describe the business problem or opportunity]
+- **Value**: [Describe the expected user and business value]
+- **Scope**: [Describe what is included and explicitly excluded]
+
 ## User Scenarios & Testing *(mandatory)*
 
 <!--
@@ -77,6 +83,23 @@
 
 - What happens when [boundary condition]?
 - How does system handle [error scenario]?
+
+## User Experience Requirements *(mandatory)*
+
+- **UX-001**: [Describe applicable loading, success, empty, and error states]
+- **UX-002**: [Describe responsive behavior and navigation expectations]
+- **UX-003**: [Describe applicable WCAG accessibility requirements]
+- **UX-004**: [Describe clear, friendly, and actionable validation or error messages]
+
+## Performance Requirements *(mandatory)*
+
+- **PERF-001**: [Define a measurable performance target or explain why N/A]
+- **PERF-002**: [Describe expectations for low-capability devices or explain why N/A]
+
+## Architectural Decisions *(mandatory)*
+
+- **Decision**: [Record relevant architectural decision or state N/A]
+- **Rationale**: [Explain why this is the simplest solution that meets requirements]
 
 ## Requirements *(mandatory)*
 

@@ -1,0 +1,39 @@
+<header class="page-header">
+  <p class="eyebrow">Compra simples e transparente</p>
+  <h1>Carrinho de compras</h1>
+  <p>Escolha seus produtos e acompanhe os valores antes de finalizar.</p>
+</header>
+
+<app-cart-feedback [feedback]="store.feedback$ | async" />
+
+<main class="shopping-layout">
+  @if (catalogState$ | async; as catalogState) {
+    <app-product-list
+      [products]="catalogState.products"
+      [loading]="catalogState.loading"
+      [error]="catalogState.error"
+      (addRequested)="addProduct($event)"
+    />
+  }
+
+  @if (store.cart$ | async; as cart) {
+    <section class="cart-panel" aria-labelledby="cart-title">
+      <h2 id="cart-title">Seu carrinho</h2>
+      @if (cart.items.length === 0) {
+        <app-cart-empty-state />
+      } @else {
+        <app-cart-list
+          [items]="cart.items"
+          (increaseRequested)="store.increaseQuantity($event)"
+          (decreaseRequested)="store.decreaseQuantity($event)"
+          (removeRequested)="store.removeProduct($event)"
+        />
+      }
+      <app-cart-summary
+        [totalItems]="cart.totalItems"
+        [totalPrice]="cart.totalPrice"
+        (clearRequested)="store.clear()"
+      />
+    </section>
+  }
+</main>

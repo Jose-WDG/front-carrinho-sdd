@@ -1,0 +1,10 @@
+.summary {
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 1rem;
+}
+
+h3,
+p {
+  margin: 0;
+}

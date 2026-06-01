@@ -1,0 +1,16 @@
+<section aria-labelledby="catalog-title">
+  <h2 id="catalog-title">Produtos</h2>
+  @if (loading) {
+    <p>Carregando produtos...</p>
+  } @else if (error) {
+    <p role="alert">{{ error }}</p>
+  } @else if (products.length === 0) {
+    <p>Nenhum produto disponível.</p>
+  } @else {
+    <div class="product-grid">
+      @for (product of products; track product.id) {
+        <app-product-card [product]="product" (addRequested)="addRequested.emit($event)" />
+      }
+    </div>
+  }
+</section>

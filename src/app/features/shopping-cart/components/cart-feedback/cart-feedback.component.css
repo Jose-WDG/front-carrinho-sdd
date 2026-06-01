@@ -1,0 +1,11 @@
+.feedback {
+  padding: 0.75rem;
+  border-left: 0.25rem solid #2257d7;
+  background: #eef3ff;
+}
+
+.feedback--restriction,
+.feedback--error {
+  border-color: #b54708;
+  background: #fff4e8;
+}

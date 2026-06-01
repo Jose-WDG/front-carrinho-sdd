@@ -1,0 +1,5 @@
+[
+  { "id": "notebook", "name": "Notebook", "unitPrice": 3500, "availableStock": 5 },
+  { "id": "headphone", "name": "Fone de ouvido", "unitPrice": 250, "availableStock": 1 },
+  { "id": "monitor", "name": "Monitor", "unitPrice": 1200, "availableStock": 0 }
+]

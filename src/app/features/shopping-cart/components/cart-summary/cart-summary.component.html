@@ -1,0 +1,12 @@
+<aside class="summary" aria-labelledby="summary-title">
+  <h3 id="summary-title">Resumo</h3>
+  <p>
+    Total de itens: <strong>{{ totalItems }}</strong>
+  </p>
+  <p>
+    Total: <strong>{{ totalPrice | currency: 'BRL' }}</strong>
+  </p>
+  @if (totalItems > 0) {
+    <button type="button" (click)="clearRequested.emit()">Limpar carrinho</button>
+  }
+</aside>

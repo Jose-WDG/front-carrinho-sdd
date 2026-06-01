@@ -1,0 +1,5 @@
+<div role="status" aria-live="polite" aria-atomic="true">
+  @if (feedback) {
+    <p [class]="'feedback feedback--' + feedback.kind">{{ feedback.message }}</p>
+  }
+</div>

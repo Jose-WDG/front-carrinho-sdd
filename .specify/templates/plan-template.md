@@ -40,7 +40,20 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **Approved specification**: Confirm business context, functional requirements,
+  acceptance criteria, edge cases, and test scenarios were reviewed and approved.
+- **Angular architecture**: Confirm Standalone Components, container/presentational
+  boundaries, dependency injection, and data-access separation.
+- **Quality**: Confirm strong typing, predictable folders, lint, and automatic
+  formatting strategy.
+- **Testing**: Confirm unit tests for business rules, services, utilities, and use
+  cases; integration tests for critical journeys; and minimum 80% coverage.
+- **UX and accessibility**: Confirm loading, success, empty, and error states,
+  responsive behavior, actionable validation, and applicable WCAG requirements.
+- **Performance**: Record measurable goals and evaluate lazy loading, list tracking,
+  bundle impact, and low-capability devices where applicable.
+- **Simplicity**: Justify new abstractions or state-management libraries with a
+  documented concrete need and the simpler alternative considered.
 
 ## Project Structure
 
